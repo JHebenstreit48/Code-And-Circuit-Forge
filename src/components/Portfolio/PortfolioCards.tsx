@@ -26,7 +26,7 @@ export default function Cards(project: IPortfolioCard) {
   const isSingleRow = tagCount <= 4;
 
   return (
-    <article className="card text-bg-dark" aria-labelledby={`${project.name}-title`}>
+    <article id={`proj-${project.id}`} className="card text-bg-dark" aria-labelledby={`${project.name}-title`}>
       <h5 id={`${project.name}-title`} className="cardTitle">
         {project.name}
       </h5>
